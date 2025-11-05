@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Reset the font family to ensure no conflicts */
+html,
+body {
+  font-family: 'Inter-Regular', Arial, Helvetica, sans-serif;
+}
+
+/* Clear and direct font declarations */
+@font-face {
+  font-family: 'Inter-Regular';
+  src: url('/fonts/Inter-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-Medium';
+  src: url('/fonts/Inter-Medium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-SemiBold';
+  src: url('/fonts/Inter-SemiBold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-Bold';
+  src: url('/fonts/Inter-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Direct CSS classes for fonts */
+.font-inter-regular {
+  font-family: 'Inter-Regular', sans-serif !important;
+}
+
+.font-inter-medium {
+  font-family: 'Inter-Medium', sans-serif !important;
+}
+
+.font-inter-semibold {
+  font-family: 'Inter-SemiBold', sans-serif !important;
+}
+
+.font-inter-bold {
+  font-family: 'Inter-Bold', sans-serif !important;
+}
+
+/* globals.css or any global CSS file */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
